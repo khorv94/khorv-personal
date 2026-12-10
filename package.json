@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "concurrently": "^10.1.0",
+    "tailwindcss": "^4.3.5"
+  },
+  "scripts": {
+    "dev": "concurrently \"npx @tailwindcss/cli -i ./assets/css/main.css -o ./static/css/style.css --watch\" \"hugo server\""
+  }
+}

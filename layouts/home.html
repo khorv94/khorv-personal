@@ -1,0 +1,11 @@
+{{ define "main" }}
+  <h1 class="text-red-500">TAILWIND BABY!!</h1>
+  <h2 class="text-green-500">Just checking...</h2>
+  {{ .Content }}
+  {{ range site.RegularPages }}
+    <section>
+      <h2><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h2>
+      {{ .Summary }}
+    </section>
+  {{ end }}
+{{ end }}
