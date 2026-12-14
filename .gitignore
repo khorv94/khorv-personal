@@ -2,7 +2,6 @@
 /node_modules/
 /resources/_gen/
 /assets/jsconfig.json
-/static/css/style.css
 hugo_stats.json
 
 # Executable may be added to repository
@@ -12,3 +11,4 @@ hugo.linux
 
 # Temporary lock file while building
 /.hugo_build.lock
+static/css/style.css
